@@ -1,7 +1,7 @@
 [package]
 name = "pc-rs"
 version = "0.2.3"
-edition = "2021"
+edition = "2024"
 authors = ["Mat Wood <thepacketgeek@users.noreply.github.com>"]
 description = "CLI utility for printing a column from tabular input"
 categories = ["command-line-interface"]
@@ -12,10 +12,10 @@ readme = "README.md"
 repository = "https://github.com/thepacketgeek/pc-rs"
 
 [dependencies]
-anyhow = "1.0.75"
-clap = { version = "4.4.8", features = ["derive"] }
-clap-stdin = { version = "0.5.0" }
-regex = "1.10.2"
+anyhow = "1.0"
+clap = { version = "4.6", features = ["derive"] }
+clap-stdin = { version = "1.0" }
+regex = "1.13"
 
 [[bin]]
 name = "pc"
